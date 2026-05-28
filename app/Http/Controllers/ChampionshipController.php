@@ -100,7 +100,7 @@ class ChampionshipController extends Controller
 
         $teams = Team::all(); //checkbox
 
-        // $best=$team->championships()->wherePivot('position', 1)->get();
+        //$best=$championships->team->championships()->wherePivot('position', 1)->get();
 
         return view('championships.estadisticas', compact('championships', 'teams',));
     }
